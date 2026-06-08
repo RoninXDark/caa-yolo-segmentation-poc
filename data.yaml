@@ -1,0 +1,11 @@
+# Auto-generated from CVAT COCO export
+path: .
+train: images/train
+val: images/val
+
+names:
+  0: car flipped
+  1: open door
+  2: car defect
+  3: no car
+  4: car detected

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# YOLO / Ultralytics generated artifacts
+*.cache
+runs/
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Keep portfolio-ready reports and images
+!docs/assets/**
+!reports/**
